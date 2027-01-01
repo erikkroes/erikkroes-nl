@@ -1,10 +1,9 @@
 ---
 _template: post
-title: 2027 selection
-date: 2027-01-01T10:20:00.000+01:00
+title: 2027 selection observations
+date: 2027-01-01T10:27:00.000+01:00
 ---
-First task of 2027: going through the new lego sets and selecting my new "wants"
+Also two observations for Lego in 2027:
 
-Not that many actually?
-
-https://brickset.com/sets/year-2027
+- No new monkie kid sets
+- No new sets with roadplates
